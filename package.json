@@ -1,0 +1,12 @@
+{
+  "name": "dayu-login-skills",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dayu:login": "node scripts/login.mjs"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.49.0"
+  }
+}

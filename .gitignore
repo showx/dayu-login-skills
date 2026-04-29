@@ -1,0 +1,9 @@
+node_modules/
+.env
+dayu-cookies.json
+dayu-token.txt
+dayu-token.json
+*.cookies.json
+.dayu-edge-profile/
+.dayu-edge-profile-*/
+dayu-token-*.txt
